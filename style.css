@@ -1,0 +1,29 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #FCE4EC;
+  color: #3B0718;
+  padding: 30px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+h1 {
+  color: #581845;
+}
+
+button {padding:8px 16px; border: 2px solid #581845; border-radius: 3px;
+     background: #3B0718; color:#ffffff; font: inherit;}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1f2933;
+  outline-offset: 3px;
+}
